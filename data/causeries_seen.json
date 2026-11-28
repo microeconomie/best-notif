@@ -84,8 +84,8 @@
     ],
     "date": "Lundi 14 décembre 2026 à 19h30",
     "date_iso": "2026-12-14",
-    "derniere_maj": "2026-11-28T14:07",
-    "dispo_le": "2026-11-28T14:07",
+    "derniere_maj": "2026-11-28T14:49",
+    "dispo_le": "2026-11-28T14:49",
     "inscrits": 19,
     "intervenant": "Arnaud Zegierman",
     "journal": [
@@ -303,7 +303,7 @@
     ],
     "date": "Mercredi 2 décembre 2026 à 19h30",
     "date_iso": "2026-12-02",
-    "derniere_maj": "2026-11-28T14:07",
+    "derniere_maj": "2026-11-28T14:49",
     "dispo_le": "2026-11-22T18:10",
     "inscrits": 100,
     "intervenant": "Pierre Martinet",
@@ -331,9 +331,9 @@
     "vu_le": "2026-11-20T00:58"
   },
   "3f2d18e4-f695-411c-83f7-cae1f961b5f3": {
-    "alerte_seuil": true,
+    "alerte_seuil": false,
     "capacite": 75,
-    "complet": false,
+    "complet": true,
     "complet_le": "2026-10-23T21:46",
     "complet_marge_h": 3.0,
     "courbe": [
@@ -387,14 +387,14 @@
       ],
       [
         "2026-11-28",
-        74
+        75
       ]
     ],
     "date": "Lundi 30 novembre 2026 à 19h30",
     "date_iso": "2026-11-30",
-    "derniere_maj": "2026-11-28T14:07",
+    "derniere_maj": "2026-11-28T14:49",
     "dispo_le": "2026-11-28T14:07",
-    "inscrits": 74,
+    "inscrits": 75,
     "intervenant": "Baptiste Bellet",
     "journal": [
       [
@@ -432,11 +432,15 @@
       [
         "2026-11-28T14:07",
         "dernieres-places:1"
+      ],
+      [
+        "2026-11-28T14:49",
+        "complet"
       ]
     ],
     "lieu": "Kawaa du Lucernaire",
     "parution_marge_h": 4.8,
-    "places": 1,
+    "places": 0,
     "publie_le": "2026-10-16T15:28",
     "rouvert_le": "2026-11-28T14:07",
     "specialite": "Avocat pénaliste au barreau de Paris, Secrétaire de la Conférence 2026",
@@ -489,14 +493,14 @@
       ],
       [
         "2026-11-28",
-        46
+        47
       ]
     ],
     "date": "Mardi 8 décembre 2026 à 19h30",
     "date_iso": "2026-12-08",
-    "derniere_maj": "2026-11-28T14:07",
-    "dispo_le": "2026-11-28T14:07",
-    "inscrits": 46,
+    "derniere_maj": "2026-11-28T14:49",
+    "dispo_le": "2026-11-28T14:49",
+    "inscrits": 47,
     "intervenant": "Johann Gironnet",
     "journal": [
       [
@@ -506,7 +510,7 @@
     ],
     "lieu": "La Rotonde Stalingrad",
     "parution_marge_h": 9.1,
-    "places": 54,
+    "places": 53,
     "publie_le": "2026-11-09T10:50",
     "specialite": "Docteur en astrophysique, ingénieur de recherche au CNRS",
     "titre": "Et si les trous noirs n'étaient pas des monstres ?",
@@ -667,8 +671,8 @@
     ],
     "date": "Lundi 7 décembre 2026 à 19h30",
     "date_iso": "2026-12-07",
-    "derniere_maj": "2026-11-28T14:07",
-    "dispo_le": "2026-11-28T14:07",
+    "derniere_maj": "2026-11-28T14:49",
+    "dispo_le": "2026-11-28T14:49",
     "inscrits": 46,
     "intervenant": "Alexandre Macé Dubois",
     "journal": [
@@ -732,8 +736,8 @@
     ],
     "date": "Lundi 7 décembre 2026 à 19h30",
     "date_iso": "2026-12-07",
-    "derniere_maj": "2026-11-28T14:07",
-    "dispo_le": "2026-11-28T14:07",
+    "derniere_maj": "2026-11-28T14:49",
+    "dispo_le": "2026-11-28T14:49",
     "inscrits": 18,
     "intervenant": "Camille Renoux",
     "journal": [
@@ -813,7 +817,7 @@
     ],
     "date": "Lundi 30 novembre 2026 à 19h30",
     "date_iso": "2026-11-30",
-    "derniere_maj": "2026-11-28T14:07",
+    "derniere_maj": "2026-11-28T14:49",
     "dispo_le": "2026-11-26T13:24",
     "inscrits": 80,
     "intervenant": "Xavier Leflaive",
@@ -925,7 +929,7 @@
     ],
     "date": "Mardi 22 décembre 2026 à 19h30",
     "date_iso": "2026-12-22",
-    "derniere_maj": "2026-11-28T14:07",
+    "derniere_maj": "2026-11-28T14:49",
     "dispo_le": "2026-11-26T13:24",
     "inscrits": 75,
     "intervenant": "Cyril Lobjois",
@@ -1002,8 +1006,8 @@
     ],
     "date": "Mardi 15 décembre 2026 à 19h30",
     "date_iso": "2026-12-15",
-    "derniere_maj": "2026-11-28T14:07",
-    "dispo_le": "2026-11-28T14:07",
+    "derniere_maj": "2026-11-28T14:49",
+    "dispo_le": "2026-11-28T14:49",
     "inscrits": 89,
     "intervenant": "Yannick Lejeune",
     "journal": [
@@ -1022,11 +1026,11 @@
     "vu_le": "2026-11-19T18:45"
   },
   "d77b94b6-134b-4a6a-a3e3-f2962481f018": {
-    "alerte_seuil": true,
+    "alerte_seuil": false,
     "capacite": 75,
-    "complet": false,
-    "complet_le": null,
-    "complet_marge_h": null,
+    "complet": true,
+    "complet_le": "2026-11-28T14:49",
+    "complet_marge_h": 0.7,
     "courbe": [
       [
         "2026-11-20",
@@ -1062,14 +1066,14 @@
       ],
       [
         "2026-11-28",
-        74
+        75
       ]
     ],
     "date": "Dimanche 13 décembre 2026 à 18h00",
     "date_iso": "2026-12-13",
-    "derniere_maj": "2026-11-28T14:07",
+    "derniere_maj": "2026-11-28T14:49",
     "dispo_le": "2026-11-28T14:07",
-    "inscrits": 74,
+    "inscrits": 75,
     "intervenant": "Carole ANDRE-DESSORNES",
     "journal": [
       [
@@ -1079,11 +1083,15 @@
       [
         "2026-11-27T23:06",
         "dernieres-places:3"
+      ],
+      [
+        "2026-11-28T14:49",
+        "complet"
       ]
     ],
     "lieu": "Kawaa du Lucernaire",
     "parution_marge_h": 6.2,
-    "places": 1,
+    "places": 0,
     "publie_le": "2026-11-02T12:25",
     "specialite": "Géopolitologue, chercheuse associée à la Fondation pour la recherche stratégique",
     "titre": "D'où vient vraiment le chaos au Moyen-Orient ?",
@@ -1136,8 +1144,8 @@
     ],
     "date": "Dimanche 6 décembre 2026 à 18h00",
     "date_iso": "2026-12-06",
-    "derniere_maj": "2026-11-28T14:07",
-    "dispo_le": "2026-11-28T14:07",
+    "derniere_maj": "2026-11-28T14:49",
+    "dispo_le": "2026-11-28T14:49",
     "inscrits": 40,
     "intervenant": "Jérémy Côme",
     "journal": [

@@ -80,12 +80,16 @@
       [
         "2026-11-28",
         20
+      ],
+      [
+        "2026-11-29",
+        20
       ]
     ],
     "date": "Lundi 14 décembre 2026 à 19h30",
     "date_iso": "2026-12-14",
-    "derniere_maj": "2026-11-28T21:58",
-    "dispo_le": "2026-11-28T21:58",
+    "derniere_maj": "2026-11-29T03:24",
+    "dispo_le": "2026-11-29T03:24",
     "inscrits": 20,
     "intervenant": "Arnaud Zegierman",
     "journal": [
@@ -299,11 +303,15 @@
       [
         "2026-11-28",
         100
+      ],
+      [
+        "2026-11-29",
+        100
       ]
     ],
     "date": "Mercredi 2 décembre 2026 à 19h30",
     "date_iso": "2026-12-02",
-    "derniere_maj": "2026-11-28T21:58",
+    "derniere_maj": "2026-11-29T03:24",
     "dispo_le": "2026-11-22T18:10",
     "inscrits": 100,
     "intervenant": "Pierre Martinet",
@@ -388,11 +396,15 @@
       [
         "2026-11-28",
         75
+      ],
+      [
+        "2026-11-29",
+        75
       ]
     ],
     "date": "Lundi 30 novembre 2026 à 19h30",
     "date_iso": "2026-11-30",
-    "derniere_maj": "2026-11-28T21:58",
+    "derniere_maj": "2026-11-29T03:24",
     "dispo_le": "2026-11-28T14:07",
     "inscrits": 75,
     "intervenant": "Baptiste Bellet",
@@ -494,12 +506,16 @@
       [
         "2026-11-28",
         47
+      ],
+      [
+        "2026-11-29",
+        47
       ]
     ],
     "date": "Mardi 8 décembre 2026 à 19h30",
     "date_iso": "2026-12-08",
-    "derniere_maj": "2026-11-28T21:58",
-    "dispo_le": "2026-11-28T21:58",
+    "derniere_maj": "2026-11-29T03:24",
+    "dispo_le": "2026-11-29T03:24",
     "inscrits": 47,
     "intervenant": "Johann Gironnet",
     "journal": [
@@ -667,13 +683,17 @@
       [
         "2026-11-28",
         46
+      ],
+      [
+        "2026-11-29",
+        49
       ]
     ],
     "date": "Lundi 7 décembre 2026 à 19h30",
     "date_iso": "2026-12-07",
-    "derniere_maj": "2026-11-28T21:58",
-    "dispo_le": "2026-11-28T21:58",
-    "inscrits": 46,
+    "derniere_maj": "2026-11-29T03:24",
+    "dispo_le": "2026-11-29T03:24",
+    "inscrits": 49,
     "intervenant": "Alexandre Macé Dubois",
     "journal": [
       [
@@ -683,7 +703,7 @@
     ],
     "lieu": "Pomelo bistrot",
     "parution_marge_h": 9.1,
-    "places": 34,
+    "places": 31,
     "publie_le": "2026-11-06T10:58",
     "specialite": "Journaliste indépendant, infiltré un an aux côtés d'un trafiquant de cocaïne",
     "titre": "Profession dealer : un an en immersion avec un trafiquant de drogue",
@@ -732,13 +752,17 @@
       [
         "2026-11-28",
         19
+      ],
+      [
+        "2026-11-29",
+        21
       ]
     ],
     "date": "Lundi 7 décembre 2026 à 19h30",
     "date_iso": "2026-12-07",
-    "derniere_maj": "2026-11-28T21:58",
-    "dispo_le": "2026-11-28T21:58",
-    "inscrits": 19,
+    "derniere_maj": "2026-11-29T03:24",
+    "dispo_le": "2026-11-29T03:24",
+    "inscrits": 21,
     "intervenant": "Camille Renoux",
     "journal": [
       [
@@ -748,7 +772,7 @@
     ],
     "lieu": "Bistouille",
     "parution_marge_h": 6.2,
-    "places": 51,
+    "places": 49,
     "publie_le": "2026-11-09T12:00",
     "specialite": "Astrologue, fondatrice du Club Lunaire",
     "titre": "Faut-il prendre l'astrologie au sérieux ?",
@@ -813,11 +837,15 @@
       [
         "2026-11-28",
         80
+      ],
+      [
+        "2026-11-29",
+        80
       ]
     ],
     "date": "Lundi 30 novembre 2026 à 19h30",
     "date_iso": "2026-11-30",
-    "derniere_maj": "2026-11-28T21:58",
+    "derniere_maj": "2026-11-29T03:24",
     "dispo_le": "2026-11-26T13:24",
     "inscrits": 80,
     "intervenant": "Xavier Leflaive",
@@ -925,11 +953,15 @@
       [
         "2026-11-28",
         75
+      ],
+      [
+        "2026-11-29",
+        75
       ]
     ],
     "date": "Mardi 22 décembre 2026 à 19h30",
     "date_iso": "2026-12-22",
-    "derniere_maj": "2026-11-28T21:58",
+    "derniere_maj": "2026-11-29T03:24",
     "dispo_le": "2026-11-26T13:24",
     "inscrits": 75,
     "intervenant": "Cyril Lobjois",
@@ -1002,12 +1034,16 @@
       [
         "2026-11-28",
         90
+      ],
+      [
+        "2026-11-29",
+        90
       ]
     ],
     "date": "Mardi 15 décembre 2026 à 19h30",
     "date_iso": "2026-12-15",
-    "derniere_maj": "2026-11-28T21:58",
-    "dispo_le": "2026-11-28T21:58",
+    "derniere_maj": "2026-11-29T03:24",
+    "dispo_le": "2026-11-29T03:24",
     "inscrits": 90,
     "intervenant": "Yannick Lejeune",
     "journal": [
@@ -1067,11 +1103,15 @@
       [
         "2026-11-28",
         75
+      ],
+      [
+        "2026-11-29",
+        75
       ]
     ],
     "date": "Dimanche 13 décembre 2026 à 18h00",
     "date_iso": "2026-12-13",
-    "derniere_maj": "2026-11-28T21:58",
+    "derniere_maj": "2026-11-29T03:24",
     "dispo_le": "2026-11-28T14:07",
     "inscrits": 75,
     "intervenant": "Carole ANDRE-DESSORNES",
@@ -1140,12 +1180,16 @@
       [
         "2026-11-28",
         42
+      ],
+      [
+        "2026-11-29",
+        42
       ]
     ],
     "date": "Dimanche 6 décembre 2026 à 18h00",
     "date_iso": "2026-12-06",
-    "derniere_maj": "2026-11-28T21:58",
-    "dispo_le": "2026-11-28T21:58",
+    "derniere_maj": "2026-11-29T03:24",
+    "dispo_le": "2026-11-29T03:24",
     "inscrits": 42,
     "intervenant": "Jérémy Côme",
     "journal": [

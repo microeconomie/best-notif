@@ -1,0 +1,49 @@
+name: Essai de lecture Amio
+
+# Temporaire : lance la veille Amio contre le vrai site et montre son verdict,
+# sans rien enregistrer. Aucune etape de sauvegarde, aucun jeton d'ecriture.
+# A supprimer apres usage.
+on:
+  push:
+    branches:
+      - amio-complet-jauge
+
+permissions:
+  contents: read
+
+jobs:
+  essai:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Lire Amio sans rien ecrire
+        run: python scripts/check_amio.py
+
+      - name: Montrer le verdict par session
+        run: |
+          python - <<'PY'
+          import json
+          e = json.load(open("data/amio_seen.json"))
+          recents = {c: f for c, f in e.items() if (f.get("derniere_maj") or "") >= "2026-11-30"}
+          print(f"{len(recents)} sessions au catalogue")
+          for c, f in sorted(recents.items(), key=lambda kv: -(kv[1].get("inscrits") or -1)):
+              print(f"  {c[:38]:40} insc={str(f.get('inscrits')):>4} "
+                    f"complet={str(f.get('complet')):>5} "
+                    f"capacite={str(f.get('capacite')):>5} "
+                    f"complet_le={(f.get('complet_le') or '-')[:16]:17} "
+                    f"dispo_le={(f.get('dispo_le') or '-')[:16]:17} "
+                    f"rouvert={(f.get('rouvert_le') or '-')[:16]}")
+          PY
+
+      - name: Verifier qu'aucune revente n'a ete inventee
+        run: |
+          git diff --stat
+          if git diff -- data | grep -q '^+.*rouvert_le'; then
+            echo "Une remise en vente a ete posee pendant cet essai."; exit 1
+          fi
+          echo "Aucune remise en vente posee."

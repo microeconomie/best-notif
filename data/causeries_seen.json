@@ -87,14 +87,14 @@
       ],
       [
         "2026-11-30",
-        23
+        27
       ]
     ],
     "date": "Lundi 14 décembre 2026 à 19h30",
     "date_iso": "2026-12-14",
-    "derniere_maj": "2026-11-30T03:03",
-    "dispo_le": "2026-11-30T03:03",
-    "inscrits": 23,
+    "derniere_maj": "2026-11-30T14:45",
+    "dispo_le": "2026-11-30T14:45",
+    "inscrits": 27,
     "intervenant": "Arnaud Zegierman",
     "journal": [
       [
@@ -104,7 +104,7 @@
     ],
     "lieu": "Pomelo bistrot",
     "parution_marge_h": 9.1,
-    "places": 57,
+    "places": 53,
     "publie_le": "2026-11-09T12:41",
     "specialite": "Sociologue, cofondateur de l'institut de sondages Viavoice",
     "titre": "La France n'est pas celle que vous croyez",
@@ -319,7 +319,7 @@
     ],
     "date": "Mercredi 2 décembre 2026 à 19h30",
     "date_iso": "2026-12-02",
-    "derniere_maj": "2026-11-30T03:03",
+    "derniere_maj": "2026-11-30T14:45",
     "dispo_le": "2026-11-22T18:10",
     "inscrits": 100,
     "intervenant": "Pierre Martinet",
@@ -416,7 +416,7 @@
     ],
     "date": "Lundi 30 novembre 2026 à 19h30",
     "date_iso": "2026-11-30",
-    "derniere_maj": "2026-11-30T03:03",
+    "derniere_maj": "2026-11-30T14:45",
     "dispo_le": "2026-11-28T14:07",
     "inscrits": 75,
     "intervenant": "Baptiste Bellet",
@@ -525,14 +525,14 @@
       ],
       [
         "2026-11-30",
-        59
+        62
       ]
     ],
     "date": "Mardi 8 décembre 2026 à 19h30",
     "date_iso": "2026-12-08",
-    "derniere_maj": "2026-11-30T03:03",
-    "dispo_le": "2026-11-30T03:03",
-    "inscrits": 59,
+    "derniere_maj": "2026-11-30T14:45",
+    "dispo_le": "2026-11-30T14:45",
+    "inscrits": 62,
     "intervenant": "Johann Gironnet",
     "journal": [
       [
@@ -542,7 +542,7 @@
     ],
     "lieu": "La Rotonde Stalingrad",
     "parution_marge_h": 9.1,
-    "places": 41,
+    "places": 38,
     "publie_le": "2026-11-09T10:50",
     "specialite": "Docteur en astrophysique, ingénieur de recherche au CNRS",
     "titre": "Et si les trous noirs n'étaient pas des monstres ?",
@@ -706,14 +706,14 @@
       ],
       [
         "2026-11-30",
-        55
+        57
       ]
     ],
     "date": "Lundi 7 décembre 2026 à 19h30",
     "date_iso": "2026-12-07",
-    "derniere_maj": "2026-11-30T03:03",
-    "dispo_le": "2026-11-30T03:03",
-    "inscrits": 55,
+    "derniere_maj": "2026-11-30T14:45",
+    "dispo_le": "2026-11-30T14:45",
+    "inscrits": 57,
     "intervenant": "Alexandre Macé Dubois",
     "journal": [
       [
@@ -723,7 +723,7 @@
     ],
     "lieu": "Pomelo bistrot",
     "parution_marge_h": 9.1,
-    "places": 25,
+    "places": 23,
     "publie_le": "2026-11-06T10:58",
     "specialite": "Journaliste indépendant, infiltré un an aux côtés d'un trafiquant de cocaïne",
     "titre": "Profession dealer : un an en immersion avec un trafiquant de drogue",
@@ -779,14 +779,14 @@
       ],
       [
         "2026-11-30",
-        30
+        31
       ]
     ],
     "date": "Lundi 7 décembre 2026 à 19h30",
     "date_iso": "2026-12-07",
-    "derniere_maj": "2026-11-30T03:03",
-    "dispo_le": "2026-11-30T03:03",
-    "inscrits": 30,
+    "derniere_maj": "2026-11-30T14:45",
+    "dispo_le": "2026-11-30T14:45",
+    "inscrits": 31,
     "intervenant": "Camille Renoux",
     "journal": [
       [
@@ -796,7 +796,7 @@
     ],
     "lieu": "Bistouille",
     "parution_marge_h": 6.2,
-    "places": 40,
+    "places": 39,
     "publie_le": "2026-11-09T12:00",
     "specialite": "Astrologue, fondatrice du Club Lunaire",
     "titre": "Faut-il prendre l'astrologie au sérieux ?",
@@ -806,7 +806,7 @@
   "9ca1cb44-555b-4545-b8df-2dfcfbe3a322": {
     "alerte_seuil": false,
     "capacite": 80,
-    "complet": true,
+    "complet": false,
     "complet_le": "2026-11-17T19:30",
     "complet_marge_h": 9.6,
     "courbe": [
@@ -868,14 +868,14 @@
       ],
       [
         "2026-11-30",
-        80
+        76
       ]
     ],
     "date": "Lundi 30 novembre 2026 à 19h30",
     "date_iso": "2026-11-30",
-    "derniere_maj": "2026-11-30T03:03",
-    "dispo_le": "2026-11-26T13:24",
-    "inscrits": 80,
+    "derniere_maj": "2026-11-30T14:45",
+    "dispo_le": "2026-11-30T14:45",
+    "inscrits": 76,
     "intervenant": "Xavier Leflaive",
     "journal": [
       [
@@ -897,13 +897,17 @@
       [
         "2026-11-26T20:02",
         "complet"
+      ],
+      [
+        "2026-11-30T14:45",
+        "revente"
       ]
     ],
     "lieu": "Pomelo bistrot",
     "parution_marge_h": 4.8,
-    "places": 0,
+    "places": 4,
     "publie_le": "2026-10-12T09:39",
-    "rouvert_le": "2026-11-25T20:19",
+    "rouvert_le": "2026-11-30T14:45",
     "specialite": "Expert des politiques de l'eau, 20 ans à conseiller les gouvernements à l'OCDE",
     "titre": "Va-t-on vraiment manquer d'eau ?",
     "url": "https://causeriesdecomptoir.fr/reservation?eventId=9ca1cb44-555b-4545-b8df-2dfcfbe3a322",
@@ -993,7 +997,7 @@
     ],
     "date": "Mardi 22 décembre 2026 à 19h30",
     "date_iso": "2026-12-22",
-    "derniere_maj": "2026-11-30T03:03",
+    "derniere_maj": "2026-11-30T14:45",
     "dispo_le": "2026-11-26T13:24",
     "inscrits": 75,
     "intervenant": "Cyril Lobjois",
@@ -1073,14 +1077,14 @@
       ],
       [
         "2026-11-30",
-        101
+        103
       ]
     ],
     "date": "Mardi 15 décembre 2026 à 19h30",
     "date_iso": "2026-12-15",
-    "derniere_maj": "2026-11-30T03:03",
-    "dispo_le": "2026-11-30T03:03",
-    "inscrits": 101,
+    "derniere_maj": "2026-11-30T14:45",
+    "dispo_le": "2026-11-30T14:45",
+    "inscrits": 103,
     "intervenant": "Yannick Lejeune",
     "journal": [
       [
@@ -1094,7 +1098,7 @@
     ],
     "lieu": "La Rotonde Stalingrad",
     "parution_marge_h": 9.1,
-    "places": 19,
+    "places": 17,
     "publie_le": "2026-11-09T12:42",
     "specialite": "Directeur du digital et de l'IA du groupe IONIS (27 écoles, 35 000 étudiants)",
     "titre": "Pourquoi apprendre quand l'IA sait déjà tout ?",
@@ -1155,7 +1159,7 @@
     ],
     "date": "Dimanche 13 décembre 2026 à 18h00",
     "date_iso": "2026-12-13",
-    "derniere_maj": "2026-11-30T03:03",
+    "derniere_maj": "2026-11-30T14:45",
     "dispo_le": "2026-11-28T14:07",
     "inscrits": 75,
     "intervenant": "Carole ANDRE-DESSORNES",
@@ -1231,14 +1235,14 @@
       ],
       [
         "2026-11-30",
-        46
+        47
       ]
     ],
     "date": "Dimanche 6 décembre 2026 à 18h00",
     "date_iso": "2026-12-06",
-    "derniere_maj": "2026-11-30T03:03",
-    "dispo_le": "2026-11-30T03:03",
-    "inscrits": 46,
+    "derniere_maj": "2026-11-30T14:45",
+    "dispo_le": "2026-11-30T14:45",
+    "inscrits": 47,
     "intervenant": "Jérémy Côme",
     "journal": [
       [
@@ -1248,7 +1252,7 @@
     ],
     "lieu": "Kawaa du Lucernaire",
     "parution_marge_h": 6.2,
-    "places": 29,
+    "places": 28,
     "publie_le": "2026-11-06T10:58",
     "specialite": "Chroniqueur savoir-vivre sur France 2 et Europe 1, auteur des « Secrets de Monsieur Bonnes Manières » (Fayard)",
     "titre": "Faut-il encore avoir de bonnes manières ?",

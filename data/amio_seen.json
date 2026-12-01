@@ -65,10 +65,14 @@
       [
         "2026-11-30",
         87
+      ],
+      [
+        "2026-12-01",
+        87
       ]
     ],
     "date": "Mercredi 2 décembre 2026",
-    "derniere_maj": "2026-11-30T21:13",
+    "derniere_maj": "2026-12-01T10:41",
     "dispo_le": null,
     "inscrits": 87,
     "intervenant": "Juliette Hazart",
@@ -154,12 +158,16 @@
       [
         "2026-11-30",
         90
+      ],
+      [
+        "2026-12-01",
+        87
       ]
     ],
     "date": "Mardi 8 décembre 2026",
-    "derniere_maj": "2026-11-30T21:13",
+    "derniere_maj": "2026-12-01T10:41",
     "dispo_le": "2026-11-17T13:06",
-    "inscrits": 90,
+    "inscrits": 87,
     "intervenant": "Monia Djillali",
     "journal": [
       [
@@ -219,10 +227,14 @@
       [
         "2026-11-30",
         48
+      ],
+      [
+        "2026-12-01",
+        48
       ]
     ],
     "date": "Dimanche 13 décembre 2026",
-    "derniere_maj": "2026-11-30T21:13",
+    "derniere_maj": "2026-12-01T10:41",
     "dispo_le": "2026-11-30T07:55",
     "inscrits": 48,
     "intervenant": "Hubert Guerin",
@@ -280,10 +292,14 @@
       [
         "2026-11-30",
         63
+      ],
+      [
+        "2026-12-01",
+        63
       ]
     ],
     "date": "Mardi 15 décembre 2026",
-    "derniere_maj": "2026-11-30T21:13",
+    "derniere_maj": "2026-12-01T10:41",
     "dispo_le": "2026-11-24T10:20",
     "inscrits": 63,
     "intervenant": "Khaled Miloudi",
@@ -493,10 +509,14 @@
       [
         "2026-11-30",
         20
+      ],
+      [
+        "2026-12-01",
+        20
       ]
     ],
     "date": "Lundi 7 décembre 2026",
-    "derniere_maj": "2026-11-30T21:13",
+    "derniere_maj": "2026-12-01T10:41",
     "dispo_le": "2026-11-30T07:55",
     "inscrits": 20,
     "intervenant": "Guillaume Aulanier",
@@ -578,12 +598,16 @@
       [
         "2026-11-30",
         34
+      ],
+      [
+        "2026-12-01",
+        35
       ]
     ],
     "date": "Lundi 14 décembre 2026",
-    "derniere_maj": "2026-11-30T21:13",
+    "derniere_maj": "2026-12-01T10:41",
     "dispo_le": "2026-11-30T07:55",
-    "inscrits": 34,
+    "inscrits": 35,
     "intervenant": "Olivier Lagage",
     "journal": [
       [
@@ -1030,10 +1054,14 @@
       [
         "2026-11-30",
         100
+      ],
+      [
+        "2026-12-01",
+        100
       ]
     ],
     "date": "Lundi 30 novembre 2026",
-    "derniere_maj": "2026-11-30T21:13",
+    "derniere_maj": "2026-12-01T10:41",
     "inscrits": 100,
     "intervenant": "Oliveira 2",
     "journal": [

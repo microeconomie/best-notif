@@ -72,13 +72,13 @@
       ],
       [
         "2026-12-02",
-        87
+        86
       ]
     ],
     "date": "Mercredi 2 décembre 2026",
-    "derniere_maj": "2026-12-02T08:46",
+    "derniere_maj": "2026-12-02T22:20",
     "dispo_le": null,
-    "inscrits": 87,
+    "inscrits": 86,
     "intervenant": "Juliette Hazart",
     "journal": [
       [
@@ -173,7 +173,7 @@
       ]
     ],
     "date": "Mardi 8 décembre 2026",
-    "derniere_maj": "2026-12-02T08:46",
+    "derniere_maj": "2026-12-02T22:20",
     "dispo_le": "2026-11-17T13:06",
     "inscrits": 89,
     "intervenant": "Monia Djillali",
@@ -242,13 +242,13 @@
       ],
       [
         "2026-12-02",
-        48
+        54
       ]
     ],
     "date": "Dimanche 13 décembre 2026",
-    "derniere_maj": "2026-12-02T08:46",
+    "derniere_maj": "2026-12-02T22:20",
     "dispo_le": "2026-11-30T07:55",
-    "inscrits": 48,
+    "inscrits": 54,
     "intervenant": "Hubert Guerin",
     "journal": [
       [
@@ -315,7 +315,7 @@
       ]
     ],
     "date": "Mardi 15 décembre 2026",
-    "derniere_maj": "2026-12-02T08:46",
+    "derniere_maj": "2026-12-02T22:20",
     "dispo_le": "2026-11-24T10:20",
     "inscrits": 61,
     "intervenant": "Khaled Miloudi",
@@ -329,10 +329,10 @@
         "complet"
       ]
     ],
-    "lieu": "Bar à Paris",
+    "lieu": "Les Bêtises",
     "parution_marge_h": 7.4,
     "titre": "Ancien braqueur : condamné à 29 ans de prison",
-    "url": "https://amioclub.com/checkout?date=Mardi%2015%20d%C3%A9cembre%202026&title=Ancien%20braqueur%20%3A%20condamn%C3%A9%20%C3%A0%2029%20ans%20de%20prison&event=braqueur-khaled-miloudi&venue=Bar%20%C3%A0%20Paris#liste-attente",
+    "url": "https://amioclub.com/checkout?date=Mardi%2015%20d%C3%A9cembre%202026&title=Ancien%20braqueur%20%3A%20condamn%C3%A9%20%C3%A0%2029%20ans%20de%20prison&event=braqueur-khaled-miloudi&venue=Les%20B%C3%AAtises%2C%2023%20Rue%20de%20Lappe%2C%2075011%20Paris#liste-attente",
     "vu_le": "2026-11-22T18:26"
   },
   "cold-cases-antoine-sauvestre-vinci": {
@@ -532,13 +532,13 @@
       ],
       [
         "2026-12-02",
-        23
+        25
       ]
     ],
     "date": "Lundi 7 décembre 2026",
-    "derniere_maj": "2026-12-02T08:46",
+    "derniere_maj": "2026-12-02T22:20",
     "dispo_le": "2026-11-30T07:55",
-    "inscrits": 23,
+    "inscrits": 25,
     "intervenant": "Guillaume Aulanier",
     "journal": [
       [
@@ -625,13 +625,13 @@
       ],
       [
         "2026-12-02",
-        37
+        44
       ]
     ],
     "date": "Lundi 14 décembre 2026",
-    "derniere_maj": "2026-12-02T08:46",
+    "derniere_maj": "2026-12-02T22:20",
     "dispo_le": "2026-11-30T07:55",
-    "inscrits": 37,
+    "inscrits": 44,
     "intervenant": "Olivier Lagage",
     "journal": [
       [

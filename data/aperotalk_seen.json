@@ -139,16 +139,21 @@
   },
   "la-technologie-nous-rend-elle-plus-seuls": {
     "capacite": null,
-    "complet": false,
-    "complet_marge_h": null,
+    "complet": true,
+    "complet_le": "2026-12-02T22:36",
+    "complet_marge_h": 6.4,
     "date": "Jeudi 17 décembre",
-    "derniere_maj": "2026-12-02T16:12",
+    "derniere_maj": "2026-12-02T22:36",
     "dispo_le": "2026-12-02T16:12",
     "intervenant": "Baptiste Detombe",
     "journal": [
       [
         "2026-11-01T19:44",
         "drop"
+      ],
+      [
+        "2026-12-02T22:36",
+        "complet"
       ]
     ],
     "lieu": "Pinot Grigio",
@@ -163,7 +168,7 @@
     "complet_le": "2026-11-16T15:12",
     "complet_marge_h": null,
     "date": "Vendredi 4 décembre",
-    "derniere_maj": "2026-12-02T16:12",
+    "derniere_maj": "2026-12-02T22:36",
     "dispo_le": null,
     "intervenant": "Alexia",
     "journal": [
@@ -225,8 +230,8 @@
     "complet": false,
     "complet_marge_h": null,
     "date": "Lundi 7 décembre",
-    "derniere_maj": "2026-12-02T16:12",
-    "dispo_le": "2026-12-02T16:12",
+    "derniere_maj": "2026-12-02T22:36",
+    "dispo_le": "2026-12-02T22:36",
     "intervenant": "Ophélie Roque",
     "journal": [
       [

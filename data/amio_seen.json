@@ -73,10 +73,14 @@
       [
         "2026-12-02",
         86
+      ],
+      [
+        "2026-12-03",
+        86
       ]
     ],
     "date": "Mercredi 2 décembre 2026",
-    "derniere_maj": "2026-12-02T22:47",
+    "derniere_maj": "2026-12-03T00:40",
     "dispo_le": null,
     "inscrits": 86,
     "intervenant": "Juliette Hazart",
@@ -170,10 +174,14 @@
       [
         "2026-12-02",
         89
+      ],
+      [
+        "2026-12-03",
+        89
       ]
     ],
     "date": "Mardi 8 décembre 2026",
-    "derniere_maj": "2026-12-02T22:47",
+    "derniere_maj": "2026-12-03T00:40",
     "dispo_le": "2026-11-17T13:06",
     "inscrits": 89,
     "intervenant": "Monia Djillali",
@@ -243,10 +251,14 @@
       [
         "2026-12-02",
         56
+      ],
+      [
+        "2026-12-03",
+        56
       ]
     ],
     "date": "Dimanche 13 décembre 2026",
-    "derniere_maj": "2026-12-02T22:47",
+    "derniere_maj": "2026-12-03T00:40",
     "dispo_le": "2026-11-30T07:55",
     "inscrits": 56,
     "intervenant": "Hubert Guerin",
@@ -312,10 +324,14 @@
       [
         "2026-12-02",
         61
+      ],
+      [
+        "2026-12-03",
+        61
       ]
     ],
     "date": "Mardi 15 décembre 2026",
-    "derniere_maj": "2026-12-02T22:47",
+    "derniere_maj": "2026-12-03T00:40",
     "dispo_le": "2026-11-24T10:20",
     "inscrits": 61,
     "intervenant": "Khaled Miloudi",
@@ -533,10 +549,14 @@
       [
         "2026-12-02",
         25
+      ],
+      [
+        "2026-12-03",
+        25
       ]
     ],
     "date": "Lundi 7 décembre 2026",
-    "derniere_maj": "2026-12-02T22:47",
+    "derniere_maj": "2026-12-03T00:40",
     "dispo_le": "2026-11-30T07:55",
     "inscrits": 25,
     "intervenant": "Guillaume Aulanier",
@@ -626,10 +646,14 @@
       [
         "2026-12-02",
         44
+      ],
+      [
+        "2026-12-03",
+        44
       ]
     ],
     "date": "Lundi 14 décembre 2026",
-    "derniere_maj": "2026-12-02T22:47",
+    "derniere_maj": "2026-12-03T00:40",
     "dispo_le": "2026-11-30T07:55",
     "inscrits": 44,
     "intervenant": "Olivier Lagage",

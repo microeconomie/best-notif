@@ -104,8 +104,8 @@
     ],
     "date": "Lundi 14 décembre 2026 à 19h30",
     "date_iso": "2026-12-14",
-    "derniere_maj": "2026-12-03T00:42",
-    "dispo_le": "2026-12-03T00:42",
+    "derniere_maj": "2026-12-03T04:42",
+    "dispo_le": "2026-12-03T04:42",
     "inscrits": 38,
     "intervenant": "Arnaud Zegierman",
     "journal": [
@@ -562,8 +562,8 @@
     ],
     "date": "Mardi 8 décembre 2026 à 19h30",
     "date_iso": "2026-12-08",
-    "derniere_maj": "2026-12-03T00:42",
-    "dispo_le": "2026-12-03T00:42",
+    "derniere_maj": "2026-12-03T04:42",
+    "dispo_le": "2026-12-03T04:42",
     "inscrits": 79,
     "intervenant": "Johann Gironnet",
     "journal": [
@@ -755,8 +755,8 @@
     ],
     "date": "Lundi 7 décembre 2026 à 19h30",
     "date_iso": "2026-12-07",
-    "derniere_maj": "2026-12-03T00:42",
-    "dispo_le": "2026-12-03T00:42",
+    "derniere_maj": "2026-12-03T04:42",
+    "dispo_le": "2026-12-03T04:42",
     "inscrits": 68,
     "intervenant": "Alexandre Macé Dubois",
     "journal": [
@@ -840,8 +840,8 @@
     ],
     "date": "Lundi 7 décembre 2026 à 19h30",
     "date_iso": "2026-12-07",
-    "derniere_maj": "2026-12-03T00:42",
-    "dispo_le": "2026-12-03T00:42",
+    "derniere_maj": "2026-12-03T04:42",
+    "dispo_le": "2026-12-03T04:42",
     "inscrits": 45,
     "intervenant": "Camille Renoux",
     "journal": [
@@ -1069,7 +1069,7 @@
     ],
     "date": "Mardi 22 décembre 2026 à 19h30",
     "date_iso": "2026-12-22",
-    "derniere_maj": "2026-12-03T00:42",
+    "derniere_maj": "2026-12-03T04:42",
     "dispo_le": "2026-11-26T13:24",
     "inscrits": 75,
     "intervenant": "Cyril Lobjois",
@@ -1166,8 +1166,8 @@
     ],
     "date": "Mardi 15 décembre 2026 à 19h30",
     "date_iso": "2026-12-15",
-    "derniere_maj": "2026-12-03T00:42",
-    "dispo_le": "2026-12-03T00:42",
+    "derniere_maj": "2026-12-03T04:42",
+    "dispo_le": "2026-12-03T04:42",
     "inscrits": 112,
     "intervenant": "Yannick Lejeune",
     "journal": [
@@ -1255,7 +1255,7 @@
     ],
     "date": "Dimanche 13 décembre 2026 à 18h00",
     "date_iso": "2026-12-13",
-    "derniere_maj": "2026-12-03T00:42",
+    "derniere_maj": "2026-12-03T04:42",
     "dispo_le": "2026-11-28T14:07",
     "inscrits": 75,
     "intervenant": "Carole ANDRE-DESSORNES",
@@ -1343,14 +1343,14 @@
       ],
       [
         "2026-12-03",
-        58
+        59
       ]
     ],
     "date": "Dimanche 6 décembre 2026 à 18h00",
     "date_iso": "2026-12-06",
-    "derniere_maj": "2026-12-03T00:42",
-    "dispo_le": "2026-12-03T00:42",
-    "inscrits": 58,
+    "derniere_maj": "2026-12-03T04:42",
+    "dispo_le": "2026-12-03T04:42",
+    "inscrits": 59,
     "intervenant": "Jérémy Côme",
     "journal": [
       [
@@ -1360,7 +1360,7 @@
     ],
     "lieu": "Kawaa du Lucernaire",
     "parution_marge_h": 6.2,
-    "places": 17,
+    "places": 16,
     "publie_le": "2026-11-06T10:58",
     "specialite": "Chroniqueur savoir-vivre sur France 2 et Europe 1, auteur des « Secrets de Monsieur Bonnes Manières » (Fayard)",
     "titre": "Faut-il encore avoir de bonnes manières ?",

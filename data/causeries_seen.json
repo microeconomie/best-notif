@@ -96,12 +96,16 @@
       [
         "2026-12-02",
         38
+      ],
+      [
+        "2026-12-03",
+        38
       ]
     ],
     "date": "Lundi 14 décembre 2026 à 19h30",
     "date_iso": "2026-12-14",
-    "derniere_maj": "2026-12-02T22:49",
-    "dispo_le": "2026-12-02T22:49",
+    "derniere_maj": "2026-12-03T00:42",
+    "dispo_le": "2026-12-03T00:42",
     "inscrits": 38,
     "intervenant": "Arnaud Zegierman",
     "journal": [
@@ -550,12 +554,16 @@
       [
         "2026-12-02",
         79
+      ],
+      [
+        "2026-12-03",
+        79
       ]
     ],
     "date": "Mardi 8 décembre 2026 à 19h30",
     "date_iso": "2026-12-08",
-    "derniere_maj": "2026-12-02T22:49",
-    "dispo_le": "2026-12-02T22:49",
+    "derniere_maj": "2026-12-03T00:42",
+    "dispo_le": "2026-12-03T00:42",
     "inscrits": 79,
     "intervenant": "Johann Gironnet",
     "journal": [
@@ -739,12 +747,16 @@
       [
         "2026-12-02",
         68
+      ],
+      [
+        "2026-12-03",
+        68
       ]
     ],
     "date": "Lundi 7 décembre 2026 à 19h30",
     "date_iso": "2026-12-07",
-    "derniere_maj": "2026-12-02T22:49",
-    "dispo_le": "2026-12-02T22:49",
+    "derniere_maj": "2026-12-03T00:42",
+    "dispo_le": "2026-12-03T00:42",
     "inscrits": 68,
     "intervenant": "Alexandre Macé Dubois",
     "journal": [
@@ -820,12 +832,16 @@
       [
         "2026-12-02",
         45
+      ],
+      [
+        "2026-12-03",
+        45
       ]
     ],
     "date": "Lundi 7 décembre 2026 à 19h30",
     "date_iso": "2026-12-07",
-    "derniere_maj": "2026-12-02T22:49",
-    "dispo_le": "2026-12-02T22:49",
+    "derniere_maj": "2026-12-03T00:42",
+    "dispo_le": "2026-12-03T00:42",
     "inscrits": 45,
     "intervenant": "Camille Renoux",
     "journal": [
@@ -1045,11 +1061,15 @@
       [
         "2026-12-02",
         75
+      ],
+      [
+        "2026-12-03",
+        75
       ]
     ],
     "date": "Mardi 22 décembre 2026 à 19h30",
     "date_iso": "2026-12-22",
-    "derniere_maj": "2026-12-02T22:49",
+    "derniere_maj": "2026-12-03T00:42",
     "dispo_le": "2026-11-26T13:24",
     "inscrits": 75,
     "intervenant": "Cyril Lobjois",
@@ -1138,13 +1158,17 @@
       [
         "2026-12-02",
         111
+      ],
+      [
+        "2026-12-03",
+        112
       ]
     ],
     "date": "Mardi 15 décembre 2026 à 19h30",
     "date_iso": "2026-12-15",
-    "derniere_maj": "2026-12-02T22:49",
-    "dispo_le": "2026-12-02T22:49",
-    "inscrits": 111,
+    "derniere_maj": "2026-12-03T00:42",
+    "dispo_le": "2026-12-03T00:42",
+    "inscrits": 112,
     "intervenant": "Yannick Lejeune",
     "journal": [
       [
@@ -1158,7 +1182,7 @@
     ],
     "lieu": "La Rotonde Stalingrad",
     "parution_marge_h": 9.1,
-    "places": 9,
+    "places": 8,
     "publie_le": "2026-11-09T12:42",
     "specialite": "Directeur du digital et de l'IA du groupe IONIS (27 écoles, 35 000 étudiants)",
     "titre": "Pourquoi apprendre quand l'IA sait déjà tout ?",
@@ -1223,11 +1247,15 @@
       [
         "2026-12-02",
         75
+      ],
+      [
+        "2026-12-03",
+        75
       ]
     ],
     "date": "Dimanche 13 décembre 2026 à 18h00",
     "date_iso": "2026-12-13",
-    "derniere_maj": "2026-12-02T22:49",
+    "derniere_maj": "2026-12-03T00:42",
     "dispo_le": "2026-11-28T14:07",
     "inscrits": 75,
     "intervenant": "Carole ANDRE-DESSORNES",
@@ -1312,13 +1340,17 @@
       [
         "2026-12-02",
         57
+      ],
+      [
+        "2026-12-03",
+        58
       ]
     ],
     "date": "Dimanche 6 décembre 2026 à 18h00",
     "date_iso": "2026-12-06",
-    "derniere_maj": "2026-12-02T22:49",
-    "dispo_le": "2026-12-02T22:49",
-    "inscrits": 57,
+    "derniere_maj": "2026-12-03T00:42",
+    "dispo_le": "2026-12-03T00:42",
+    "inscrits": 58,
     "intervenant": "Jérémy Côme",
     "journal": [
       [
@@ -1328,7 +1360,7 @@
     ],
     "lieu": "Kawaa du Lucernaire",
     "parution_marge_h": 6.2,
-    "places": 18,
+    "places": 17,
     "publie_le": "2026-11-06T10:58",
     "specialite": "Chroniqueur savoir-vivre sur France 2 et Europe 1, auteur des « Secrets de Monsieur Bonnes Manières » (Fayard)",
     "titre": "Faut-il encore avoir de bonnes manières ?",

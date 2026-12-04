@@ -143,7 +143,7 @@
     "complet_le": "2026-12-02T22:36",
     "complet_marge_h": 6.4,
     "date": "Jeudi 17 décembre",
-    "derniere_maj": "2026-12-04T00:41",
+    "derniere_maj": "2026-12-04T04:41",
     "dispo_le": "2026-12-02T16:12",
     "intervenant": "Baptiste Detombe",
     "journal": [
@@ -168,7 +168,7 @@
     "complet_le": "2026-11-16T15:12",
     "complet_marge_h": null,
     "date": "Vendredi 4 décembre",
-    "derniere_maj": "2026-12-04T00:41",
+    "derniere_maj": "2026-12-04T04:41",
     "dispo_le": null,
     "intervenant": "Alexia",
     "journal": [
@@ -230,8 +230,8 @@
     "complet": false,
     "complet_marge_h": null,
     "date": "Lundi 7 décembre",
-    "derniere_maj": "2026-12-04T00:41",
-    "dispo_le": "2026-12-04T00:41",
+    "derniere_maj": "2026-12-04T04:41",
+    "dispo_le": "2026-12-04T04:41",
     "intervenant": "Ophélie Roque",
     "journal": [
       [

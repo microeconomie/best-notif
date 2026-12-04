@@ -100,12 +100,16 @@
       [
         "2026-12-03",
         40
+      ],
+      [
+        "2026-12-04",
+        40
       ]
     ],
     "date": "Lundi 14 décembre 2026 à 19h30",
     "date_iso": "2026-12-14",
-    "derniere_maj": "2026-12-03T21:55",
-    "dispo_le": "2026-12-03T21:55",
+    "derniere_maj": "2026-12-04T00:42",
+    "dispo_le": "2026-12-04T00:42",
     "inscrits": 40,
     "intervenant": "Arnaud Zegierman",
     "journal": [
@@ -558,13 +562,17 @@
       [
         "2026-12-03",
         87
+      ],
+      [
+        "2026-12-04",
+        89
       ]
     ],
     "date": "Mardi 8 décembre 2026 à 19h30",
     "date_iso": "2026-12-08",
-    "derniere_maj": "2026-12-03T21:55",
-    "dispo_le": "2026-12-03T21:55",
-    "inscrits": 87,
+    "derniere_maj": "2026-12-04T00:42",
+    "dispo_le": "2026-12-04T00:42",
+    "inscrits": 89,
     "intervenant": "Johann Gironnet",
     "journal": [
       [
@@ -574,7 +582,7 @@
     ],
     "lieu": "La Rotonde Stalingrad",
     "parution_marge_h": 9.1,
-    "places": 13,
+    "places": 11,
     "publie_le": "2026-11-09T10:50",
     "specialite": "Docteur en astrophysique, ingénieur de recherche au CNRS",
     "titre": "Et si les trous noirs n'étaient pas des monstres ?",
@@ -751,12 +759,16 @@
       [
         "2026-12-03",
         79
+      ],
+      [
+        "2026-12-04",
+        79
       ]
     ],
     "date": "Lundi 7 décembre 2026 à 19h30",
     "date_iso": "2026-12-07",
-    "derniere_maj": "2026-12-03T21:55",
-    "dispo_le": "2026-12-03T21:55",
+    "derniere_maj": "2026-12-04T00:42",
+    "dispo_le": "2026-12-04T00:42",
     "inscrits": 79,
     "intervenant": "Alexandre Macé Dubois",
     "journal": [
@@ -840,13 +852,17 @@
       [
         "2026-12-03",
         49
+      ],
+      [
+        "2026-12-04",
+        50
       ]
     ],
     "date": "Lundi 7 décembre 2026 à 19h30",
     "date_iso": "2026-12-07",
-    "derniere_maj": "2026-12-03T21:55",
-    "dispo_le": "2026-12-03T21:55",
-    "inscrits": 49,
+    "derniere_maj": "2026-12-04T00:42",
+    "dispo_le": "2026-12-04T00:42",
+    "inscrits": 50,
     "intervenant": "Camille Renoux",
     "journal": [
       [
@@ -856,7 +872,7 @@
     ],
     "lieu": "Bistouille",
     "parution_marge_h": 6.2,
-    "places": 21,
+    "places": 20,
     "publie_le": "2026-11-09T12:00",
     "specialite": "Astrologue, fondatrice du Club Lunaire",
     "titre": "Faut-il prendre l'astrologie au sérieux ?",
@@ -1069,11 +1085,15 @@
       [
         "2026-12-03",
         75
+      ],
+      [
+        "2026-12-04",
+        75
       ]
     ],
     "date": "Mardi 22 décembre 2026 à 19h30",
     "date_iso": "2026-12-22",
-    "derniere_maj": "2026-12-03T21:55",
+    "derniere_maj": "2026-12-04T00:42",
     "dispo_le": "2026-11-26T13:24",
     "inscrits": 75,
     "intervenant": "Cyril Lobjois",
@@ -1166,12 +1186,16 @@
       [
         "2026-12-03",
         118
+      ],
+      [
+        "2026-12-04",
+        118
       ]
     ],
     "date": "Mardi 15 décembre 2026 à 19h30",
     "date_iso": "2026-12-15",
-    "derniere_maj": "2026-12-03T21:55",
-    "dispo_le": "2026-12-03T21:55",
+    "derniere_maj": "2026-12-04T00:42",
+    "dispo_le": "2026-12-04T00:42",
     "inscrits": 118,
     "intervenant": "Yannick Lejeune",
     "journal": [
@@ -1255,11 +1279,15 @@
       [
         "2026-12-03",
         75
+      ],
+      [
+        "2026-12-04",
+        75
       ]
     ],
     "date": "Dimanche 13 décembre 2026 à 18h00",
     "date_iso": "2026-12-13",
-    "derniere_maj": "2026-12-03T21:55",
+    "derniere_maj": "2026-12-04T00:42",
     "dispo_le": "2026-11-28T14:07",
     "inscrits": 75,
     "intervenant": "Carole ANDRE-DESSORNES",
@@ -1348,13 +1376,17 @@
       [
         "2026-12-03",
         65
+      ],
+      [
+        "2026-12-04",
+        66
       ]
     ],
     "date": "Dimanche 6 décembre 2026 à 18h00",
     "date_iso": "2026-12-06",
-    "derniere_maj": "2026-12-03T21:55",
-    "dispo_le": "2026-12-03T21:55",
-    "inscrits": 65,
+    "derniere_maj": "2026-12-04T00:42",
+    "dispo_le": "2026-12-04T00:42",
+    "inscrits": 66,
     "intervenant": "Jérémy Côme",
     "journal": [
       [
@@ -1364,7 +1396,7 @@
     ],
     "lieu": "Kawaa du Lucernaire",
     "parution_marge_h": 6.2,
-    "places": 10,
+    "places": 9,
     "publie_le": "2026-11-06T10:58",
     "specialite": "Chroniqueur savoir-vivre sur France 2 et Europe 1, auteur des « Secrets de Monsieur Bonnes Manières » (Fayard)",
     "titre": "Faut-il encore avoir de bonnes manières ?",

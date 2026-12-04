@@ -1421,14 +1421,14 @@
 "jours_avant_complet": "",
 "rouvert_le": "",
 "capacite": 75,
-"inscrits": 65,
-"places_restantes": 10,
-"remplissage_pct": 87,
+"inscrits": 66,
+"places_restantes": 9,
+"remplissage_pct": 88,
 "complet": "non",
 "statut": "disponible",
-"derniere_veille": "2026-12-03T21:55",
+"derniere_veille": "2026-12-04T00:42",
 "url": "https://causeriesdecomptoir.fr/reservation?eventId=da2f80de-faaf-4061-a9ed-036cd4daf0ff",
-"points_de_mesure": 14
+"points_de_mesure": 15
 },
 {
 "id": "causeries-de-comptoir--73ae36f7-a08a-4c35-906b-b2605951cd32",
@@ -1453,9 +1453,9 @@
 "remplissage_pct": 99,
 "complet": "non",
 "statut": "disponible",
-"derniere_veille": "2026-12-03T21:55",
+"derniere_veille": "2026-12-04T00:42",
 "url": "https://causeriesdecomptoir.fr/reservation?eventId=73ae36f7-a08a-4c35-906b-b2605951cd32",
-"points_de_mesure": 15
+"points_de_mesure": 16
 },
 {
 "id": "causeries-de-comptoir--99d8de39-0004-4487-9bfc-29606dad24f1",
@@ -1475,14 +1475,14 @@
 "jours_avant_complet": "",
 "rouvert_le": "",
 "capacite": 70,
-"inscrits": 49,
-"places_restantes": 21,
-"remplissage_pct": 70,
+"inscrits": 50,
+"places_restantes": 20,
+"remplissage_pct": 71,
 "complet": "non",
 "statut": "disponible",
-"derniere_veille": "2026-12-03T21:55",
+"derniere_veille": "2026-12-04T00:42",
 "url": "https://causeriesdecomptoir.fr/reservation?eventId=99d8de39-0004-4487-9bfc-29606dad24f1",
-"points_de_mesure": 14
+"points_de_mesure": 15
 },
 {
 "id": "causeries-de-comptoir--59ab7db2-72b5-400c-8799-bff8e9911c97",
@@ -1502,14 +1502,14 @@
 "jours_avant_complet": "",
 "rouvert_le": "",
 "capacite": 100,
-"inscrits": 87,
-"places_restantes": 13,
-"remplissage_pct": 87,
+"inscrits": 89,
+"places_restantes": 11,
+"remplissage_pct": 89,
 "complet": "non",
 "statut": "disponible",
-"derniere_veille": "2026-12-03T21:55",
+"derniere_veille": "2026-12-04T00:42",
 "url": "https://causeriesdecomptoir.fr/reservation?eventId=59ab7db2-72b5-400c-8799-bff8e9911c97",
-"points_de_mesure": 15
+"points_de_mesure": 16
 },
 {
 "id": "causeries-de-comptoir--d77b94b6-134b-4a6a-a3e3-f2962481f018",
@@ -1534,9 +1534,9 @@
 "remplissage_pct": 100,
 "complet": "oui",
 "statut": "complet",
-"derniere_veille": "2026-12-03T21:55",
+"derniere_veille": "2026-12-04T00:42",
 "url": "https://causeriesdecomptoir.fr/reservation?eventId=d77b94b6-134b-4a6a-a3e3-f2962481f018",
-"points_de_mesure": 14
+"points_de_mesure": 15
 },
 {
 "id": "causeries-de-comptoir--1161884b-167d-459d-9aed-b7fdf6c8e92e",
@@ -1561,9 +1561,9 @@
 "remplissage_pct": 50,
 "complet": "non",
 "statut": "disponible",
-"derniere_veille": "2026-12-03T21:55",
+"derniere_veille": "2026-12-04T00:42",
 "url": "https://causeriesdecomptoir.fr/reservation?eventId=1161884b-167d-459d-9aed-b7fdf6c8e92e",
-"points_de_mesure": 15
+"points_de_mesure": 16
 },
 {
 "id": "causeries-de-comptoir--d3ceefa9-9b66-4ff4-9ba7-55ddcd19fb3c",
@@ -1588,9 +1588,9 @@
 "remplissage_pct": 91,
 "complet": "non",
 "statut": "disponible",
-"derniere_veille": "2026-12-03T21:55",
+"derniere_veille": "2026-12-04T00:42",
 "url": "https://causeriesdecomptoir.fr/reservation?eventId=d3ceefa9-9b66-4ff4-9ba7-55ddcd19fb3c",
-"points_de_mesure": 15
+"points_de_mesure": 16
 },
 {
 "id": "causeries-de-comptoir--c2e7f14f-4dcf-475c-8b30-233e124bed22",
@@ -1615,9 +1615,9 @@
 "remplissage_pct": 100,
 "complet": "oui",
 "statut": "complet",
-"derniere_veille": "2026-12-03T21:55",
+"derniere_veille": "2026-12-04T00:42",
 "url": "https://causeriesdecomptoir.fr/reservation?eventId=c2e7f14f-4dcf-475c-8b30-233e124bed22",
-"points_de_mesure": 15
+"points_de_mesure": 16
 },
 {
 "id": "le-briefing--paris-comment-s-est-elle-batie-comment-va-t-elle-evoluer",

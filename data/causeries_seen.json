@@ -108,8 +108,8 @@
     ],
     "date": "Lundi 14 décembre 2026 à 19h30",
     "date_iso": "2026-12-14",
-    "derniere_maj": "2026-12-04T04:42",
-    "dispo_le": "2026-12-04T04:42",
+    "derniere_maj": "2026-12-04T08:42",
+    "dispo_le": "2026-12-04T08:42",
     "inscrits": 40,
     "intervenant": "Arnaud Zegierman",
     "journal": [
@@ -565,14 +565,14 @@
       ],
       [
         "2026-12-04",
-        89
+        91
       ]
     ],
     "date": "Mardi 8 décembre 2026 à 19h30",
     "date_iso": "2026-12-08",
-    "derniere_maj": "2026-12-04T04:42",
-    "dispo_le": "2026-12-04T04:42",
-    "inscrits": 89,
+    "derniere_maj": "2026-12-04T08:42",
+    "dispo_le": "2026-12-04T08:42",
+    "inscrits": 91,
     "intervenant": "Johann Gironnet",
     "journal": [
       [
@@ -582,7 +582,7 @@
     ],
     "lieu": "La Rotonde Stalingrad",
     "parution_marge_h": 9.1,
-    "places": 11,
+    "places": 9,
     "publie_le": "2026-11-09T10:50",
     "specialite": "Docteur en astrophysique, ingénieur de recherche au CNRS",
     "titre": "Et si les trous noirs n'étaient pas des monstres ?",
@@ -694,11 +694,11 @@
     "vu_le": "2026-10-20T15:30"
   },
   "73ae36f7-a08a-4c35-906b-b2605951cd32": {
-    "alerte_seuil": true,
+    "alerte_seuil": false,
     "capacite": 80,
-    "complet": false,
-    "complet_le": null,
-    "complet_marge_h": null,
+    "complet": true,
+    "complet_le": "2026-12-04T08:42",
+    "complet_marge_h": 4.0,
     "courbe": [
       [
         "2026-11-19",
@@ -762,14 +762,14 @@
       ],
       [
         "2026-12-04",
-        79
+        80
       ]
     ],
     "date": "Lundi 7 décembre 2026 à 19h30",
     "date_iso": "2026-12-07",
-    "derniere_maj": "2026-12-04T04:42",
+    "derniere_maj": "2026-12-04T08:42",
     "dispo_le": "2026-12-04T04:42",
-    "inscrits": 79,
+    "inscrits": 80,
     "intervenant": "Alexandre Macé Dubois",
     "journal": [
       [
@@ -779,11 +779,15 @@
       [
         "2026-12-03T16:42",
         "dernieres-places:3"
+      ],
+      [
+        "2026-12-04T08:42",
+        "complet"
       ]
     ],
     "lieu": "Pomelo bistrot",
     "parution_marge_h": 9.1,
-    "places": 1,
+    "places": 0,
     "publie_le": "2026-11-06T10:58",
     "specialite": "Journaliste indépendant, infiltré un an aux côtés d'un trafiquant de cocaïne",
     "titre": "Profession dealer : un an en immersion avec un trafiquant de drogue",
@@ -860,8 +864,8 @@
     ],
     "date": "Lundi 7 décembre 2026 à 19h30",
     "date_iso": "2026-12-07",
-    "derniere_maj": "2026-12-04T04:42",
-    "dispo_le": "2026-12-04T04:42",
+    "derniere_maj": "2026-12-04T08:42",
+    "dispo_le": "2026-12-04T08:42",
     "inscrits": 50,
     "intervenant": "Camille Renoux",
     "journal": [
@@ -1093,7 +1097,7 @@
     ],
     "date": "Mardi 22 décembre 2026 à 19h30",
     "date_iso": "2026-12-22",
-    "derniere_maj": "2026-12-04T04:42",
+    "derniere_maj": "2026-12-04T08:42",
     "dispo_le": "2026-11-26T13:24",
     "inscrits": 75,
     "intervenant": "Cyril Lobjois",
@@ -1194,8 +1198,8 @@
     ],
     "date": "Mardi 15 décembre 2026 à 19h30",
     "date_iso": "2026-12-15",
-    "derniere_maj": "2026-12-04T04:42",
-    "dispo_le": "2026-12-04T04:42",
+    "derniere_maj": "2026-12-04T08:42",
+    "dispo_le": "2026-12-04T08:42",
     "inscrits": 118,
     "intervenant": "Yannick Lejeune",
     "journal": [
@@ -1287,7 +1291,7 @@
     ],
     "date": "Dimanche 13 décembre 2026 à 18h00",
     "date_iso": "2026-12-13",
-    "derniere_maj": "2026-12-04T04:42",
+    "derniere_maj": "2026-12-04T08:42",
     "dispo_le": "2026-11-28T14:07",
     "inscrits": 75,
     "intervenant": "Carole ANDRE-DESSORNES",
@@ -1379,14 +1383,14 @@
       ],
       [
         "2026-12-04",
-        66
+        69
       ]
     ],
     "date": "Dimanche 6 décembre 2026 à 18h00",
     "date_iso": "2026-12-06",
-    "derniere_maj": "2026-12-04T04:42",
-    "dispo_le": "2026-12-04T04:42",
-    "inscrits": 66,
+    "derniere_maj": "2026-12-04T08:42",
+    "dispo_le": "2026-12-04T08:42",
+    "inscrits": 69,
     "intervenant": "Jérémy Côme",
     "journal": [
       [
@@ -1396,7 +1400,7 @@
     ],
     "lieu": "Kawaa du Lucernaire",
     "parution_marge_h": 6.2,
-    "places": 9,
+    "places": 6,
     "publie_le": "2026-11-06T10:58",
     "specialite": "Chroniqueur savoir-vivre sur France 2 et Europe 1, auteur des « Secrets de Monsieur Bonnes Manières » (Fayard)",
     "titre": "Faut-il encore avoir de bonnes manières ?",

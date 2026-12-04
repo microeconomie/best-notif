@@ -108,8 +108,8 @@
     ],
     "date": "Lundi 14 décembre 2026 à 19h30",
     "date_iso": "2026-12-14",
-    "derniere_maj": "2026-12-04T12:42",
-    "dispo_le": "2026-12-04T12:42",
+    "derniere_maj": "2026-12-04T16:42",
+    "dispo_le": "2026-12-04T16:42",
     "inscrits": 40,
     "intervenant": "Arnaud Zegierman",
     "journal": [
@@ -565,14 +565,14 @@
       ],
       [
         "2026-12-04",
-        91
+        93
       ]
     ],
     "date": "Mardi 8 décembre 2026 à 19h30",
     "date_iso": "2026-12-08",
-    "derniere_maj": "2026-12-04T12:42",
-    "dispo_le": "2026-12-04T12:42",
-    "inscrits": 91,
+    "derniere_maj": "2026-12-04T16:42",
+    "dispo_le": "2026-12-04T16:42",
+    "inscrits": 93,
     "intervenant": "Johann Gironnet",
     "journal": [
       [
@@ -582,7 +582,7 @@
     ],
     "lieu": "La Rotonde Stalingrad",
     "parution_marge_h": 9.1,
-    "places": 9,
+    "places": 7,
     "publie_le": "2026-11-09T10:50",
     "specialite": "Docteur en astrophysique, ingénieur de recherche au CNRS",
     "titre": "Et si les trous noirs n'étaient pas des monstres ?",
@@ -767,7 +767,7 @@
     ],
     "date": "Lundi 7 décembre 2026 à 19h30",
     "date_iso": "2026-12-07",
-    "derniere_maj": "2026-12-04T12:42",
+    "derniere_maj": "2026-12-04T16:42",
     "dispo_le": "2026-12-04T04:42",
     "inscrits": 80,
     "intervenant": "Alexandre Macé Dubois",
@@ -859,14 +859,14 @@
       ],
       [
         "2026-12-04",
-        51
+        53
       ]
     ],
     "date": "Lundi 7 décembre 2026 à 19h30",
     "date_iso": "2026-12-07",
-    "derniere_maj": "2026-12-04T12:42",
-    "dispo_le": "2026-12-04T12:42",
-    "inscrits": 51,
+    "derniere_maj": "2026-12-04T16:42",
+    "dispo_le": "2026-12-04T16:42",
+    "inscrits": 53,
     "intervenant": "Camille Renoux",
     "journal": [
       [
@@ -876,7 +876,7 @@
     ],
     "lieu": "Bistouille",
     "parution_marge_h": 6.2,
-    "places": 19,
+    "places": 17,
     "publie_le": "2026-11-09T12:00",
     "specialite": "Astrologue, fondatrice du Club Lunaire",
     "titre": "Faut-il prendre l'astrologie au sérieux ?",
@@ -1097,7 +1097,7 @@
     ],
     "date": "Mardi 22 décembre 2026 à 19h30",
     "date_iso": "2026-12-22",
-    "derniere_maj": "2026-12-04T12:42",
+    "derniere_maj": "2026-12-04T16:42",
     "dispo_le": "2026-11-26T13:24",
     "inscrits": 75,
     "intervenant": "Cyril Lobjois",
@@ -1193,14 +1193,14 @@
       ],
       [
         "2026-12-04",
-        118
+        120
       ]
     ],
     "date": "Mardi 15 décembre 2026 à 19h30",
     "date_iso": "2026-12-15",
-    "derniere_maj": "2026-12-04T12:42",
-    "dispo_le": "2026-12-04T12:42",
-    "inscrits": 118,
+    "derniere_maj": "2026-12-04T16:42",
+    "dispo_le": "2026-12-04T16:42",
+    "inscrits": 120,
     "intervenant": "Yannick Lejeune",
     "journal": [
       [
@@ -1214,7 +1214,7 @@
     ],
     "lieu": "La Rotonde Stalingrad",
     "parution_marge_h": 9.1,
-    "places": 12,
+    "places": 10,
     "publie_le": "2026-11-09T12:42",
     "specialite": "Directeur du digital et de l'IA du groupe IONIS (27 écoles, 35 000 étudiants)",
     "titre": "Pourquoi apprendre quand l'IA sait déjà tout ?",
@@ -1291,7 +1291,7 @@
     ],
     "date": "Dimanche 13 décembre 2026 à 18h00",
     "date_iso": "2026-12-13",
-    "derniere_maj": "2026-12-04T12:42",
+    "derniere_maj": "2026-12-04T16:42",
     "dispo_le": "2026-11-28T14:07",
     "inscrits": 75,
     "intervenant": "Carole ANDRE-DESSORNES",
@@ -1383,14 +1383,14 @@
       ],
       [
         "2026-12-04",
-        75
+        76
       ]
     ],
     "date": "Dimanche 6 décembre 2026 à 18h00",
     "date_iso": "2026-12-06",
-    "derniere_maj": "2026-12-04T12:42",
-    "dispo_le": "2026-12-04T12:42",
-    "inscrits": 75,
+    "derniere_maj": "2026-12-04T16:42",
+    "dispo_le": "2026-12-04T16:42",
+    "inscrits": 76,
     "intervenant": "Jérémy Côme",
     "journal": [
       [
@@ -1404,7 +1404,7 @@
     ],
     "lieu": "Kawaa du Lucernaire",
     "parution_marge_h": 6.2,
-    "places": 2,
+    "places": 1,
     "publie_le": "2026-11-06T10:58",
     "specialite": "Chroniqueur savoir-vivre sur France 2 et Europe 1, auteur des « Secrets de Monsieur Bonnes Manières » (Fayard)",
     "titre": "Faut-il encore avoir de bonnes manières ?",

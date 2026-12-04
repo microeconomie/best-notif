@@ -108,8 +108,8 @@
     ],
     "date": "Lundi 14 décembre 2026 à 19h30",
     "date_iso": "2026-12-14",
-    "derniere_maj": "2026-12-04T16:42",
-    "dispo_le": "2026-12-04T16:42",
+    "derniere_maj": "2026-12-04T20:09",
+    "dispo_le": "2026-12-04T20:09",
     "inscrits": 40,
     "intervenant": "Arnaud Zegierman",
     "journal": [
@@ -570,8 +570,8 @@
     ],
     "date": "Mardi 8 décembre 2026 à 19h30",
     "date_iso": "2026-12-08",
-    "derniere_maj": "2026-12-04T16:42",
-    "dispo_le": "2026-12-04T16:42",
+    "derniere_maj": "2026-12-04T20:09",
+    "dispo_le": "2026-12-04T20:09",
     "inscrits": 93,
     "intervenant": "Johann Gironnet",
     "journal": [
@@ -694,9 +694,9 @@
     "vu_le": "2026-10-20T15:30"
   },
   "73ae36f7-a08a-4c35-906b-b2605951cd32": {
-    "alerte_seuil": false,
+    "alerte_seuil": true,
     "capacite": 80,
-    "complet": true,
+    "complet": false,
     "complet_le": "2026-12-04T08:42",
     "complet_marge_h": 4.0,
     "courbe": [
@@ -762,14 +762,14 @@
       ],
       [
         "2026-12-04",
-        80
+        78
       ]
     ],
     "date": "Lundi 7 décembre 2026 à 19h30",
     "date_iso": "2026-12-07",
-    "derniere_maj": "2026-12-04T16:42",
-    "dispo_le": "2026-12-04T04:42",
-    "inscrits": 80,
+    "derniere_maj": "2026-12-04T20:09",
+    "dispo_le": "2026-12-04T20:09",
+    "inscrits": 78,
     "intervenant": "Alexandre Macé Dubois",
     "journal": [
       [
@@ -783,12 +783,21 @@
       [
         "2026-12-04T08:42",
         "complet"
+      ],
+      [
+        "2026-12-04T20:09",
+        "revente"
+      ],
+      [
+        "2026-12-04T20:09",
+        "dernieres-places:2"
       ]
     ],
     "lieu": "Pomelo bistrot",
     "parution_marge_h": 9.1,
-    "places": 0,
+    "places": 2,
     "publie_le": "2026-11-06T10:58",
+    "rouvert_le": "2026-12-04T20:09",
     "specialite": "Journaliste indépendant, infiltré un an aux côtés d'un trafiquant de cocaïne",
     "titre": "Profession dealer : un an en immersion avec un trafiquant de drogue",
     "url": "https://causeriesdecomptoir.fr/reservation?eventId=73ae36f7-a08a-4c35-906b-b2605951cd32",
@@ -864,8 +873,8 @@
     ],
     "date": "Lundi 7 décembre 2026 à 19h30",
     "date_iso": "2026-12-07",
-    "derniere_maj": "2026-12-04T16:42",
-    "dispo_le": "2026-12-04T16:42",
+    "derniere_maj": "2026-12-04T20:09",
+    "dispo_le": "2026-12-04T20:09",
     "inscrits": 53,
     "intervenant": "Camille Renoux",
     "journal": [
@@ -1097,7 +1106,7 @@
     ],
     "date": "Mardi 22 décembre 2026 à 19h30",
     "date_iso": "2026-12-22",
-    "derniere_maj": "2026-12-04T16:42",
+    "derniere_maj": "2026-12-04T20:09",
     "dispo_le": "2026-11-26T13:24",
     "inscrits": 75,
     "intervenant": "Cyril Lobjois",
@@ -1125,7 +1134,7 @@
     "vu_le": "2026-11-19T18:45"
   },
   "d3ceefa9-9b66-4ff4-9ba7-55ddcd19fb3c": {
-    "alerte_seuil": false,
+    "alerte_seuil": true,
     "capacite": 130,
     "complet": false,
     "complet_le": null,
@@ -1193,14 +1202,14 @@
       ],
       [
         "2026-12-04",
-        120
+        127
       ]
     ],
     "date": "Mardi 15 décembre 2026 à 19h30",
     "date_iso": "2026-12-15",
-    "derniere_maj": "2026-12-04T16:42",
-    "dispo_le": "2026-12-04T16:42",
-    "inscrits": 120,
+    "derniere_maj": "2026-12-04T20:09",
+    "dispo_le": "2026-12-04T20:09",
+    "inscrits": 127,
     "intervenant": "Yannick Lejeune",
     "journal": [
       [
@@ -1210,11 +1219,15 @@
       [
         "2026-11-29T21:03",
         "dernieres-places:2"
+      ],
+      [
+        "2026-12-04T20:09",
+        "dernieres-places:3"
       ]
     ],
     "lieu": "La Rotonde Stalingrad",
     "parution_marge_h": 9.1,
-    "places": 10,
+    "places": 3,
     "publie_le": "2026-11-09T12:42",
     "specialite": "Directeur du digital et de l'IA du groupe IONIS (27 écoles, 35 000 étudiants)",
     "titre": "Pourquoi apprendre quand l'IA sait déjà tout ?",
@@ -1291,7 +1304,7 @@
     ],
     "date": "Dimanche 13 décembre 2026 à 18h00",
     "date_iso": "2026-12-13",
-    "derniere_maj": "2026-12-04T16:42",
+    "derniere_maj": "2026-12-04T20:09",
     "dispo_le": "2026-11-28T14:07",
     "inscrits": 75,
     "intervenant": "Carole ANDRE-DESSORNES",
@@ -1319,11 +1332,11 @@
     "vu_le": "2026-11-20T00:58"
   },
   "da2f80de-faaf-4061-a9ed-036cd4daf0ff": {
-    "alerte_seuil": true,
+    "alerte_seuil": false,
     "capacite": 77,
-    "complet": false,
-    "complet_le": null,
-    "complet_marge_h": null,
+    "complet": true,
+    "complet_le": "2026-12-04T20:09",
+    "complet_marge_h": 3.5,
     "courbe": [
       [
         "2026-11-20",
@@ -1383,14 +1396,14 @@
       ],
       [
         "2026-12-04",
-        76
+        77
       ]
     ],
     "date": "Dimanche 6 décembre 2026 à 18h00",
     "date_iso": "2026-12-06",
-    "derniere_maj": "2026-12-04T16:42",
+    "derniere_maj": "2026-12-04T20:09",
     "dispo_le": "2026-12-04T16:42",
-    "inscrits": 76,
+    "inscrits": 77,
     "intervenant": "Jérémy Côme",
     "journal": [
       [
@@ -1400,11 +1413,15 @@
       [
         "2026-12-04T11:22",
         "dernieres-places:2"
+      ],
+      [
+        "2026-12-04T20:09",
+        "complet"
       ]
     ],
     "lieu": "Kawaa du Lucernaire",
     "parution_marge_h": 6.2,
-    "places": 1,
+    "places": 0,
     "publie_le": "2026-11-06T10:58",
     "specialite": "Chroniqueur savoir-vivre sur France 2 et Europe 1, auteur des « Secrets de Monsieur Bonnes Manières » (Fayard)",
     "titre": "Faut-il encore avoir de bonnes manières ?",

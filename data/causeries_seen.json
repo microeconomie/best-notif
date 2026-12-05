@@ -104,12 +104,16 @@
       [
         "2026-12-04",
         41
+      ],
+      [
+        "2026-12-05",
+        41
       ]
     ],
     "date": "Lundi 14 décembre 2026 à 19h30",
     "date_iso": "2026-12-14",
-    "derniere_maj": "2026-12-04T20:42",
-    "dispo_le": "2026-12-04T20:42",
+    "derniere_maj": "2026-12-05T00:42",
+    "dispo_le": "2026-12-05T00:42",
     "inscrits": 41,
     "intervenant": "Arnaud Zegierman",
     "journal": [
@@ -566,12 +570,16 @@
       [
         "2026-12-04",
         93
+      ],
+      [
+        "2026-12-05",
+        93
       ]
     ],
     "date": "Mardi 8 décembre 2026 à 19h30",
     "date_iso": "2026-12-08",
-    "derniere_maj": "2026-12-04T20:42",
-    "dispo_le": "2026-12-04T20:42",
+    "derniere_maj": "2026-12-05T00:42",
+    "dispo_le": "2026-12-05T00:42",
     "inscrits": 93,
     "intervenant": "Johann Gironnet",
     "journal": [
@@ -763,12 +771,16 @@
       [
         "2026-12-04",
         78
+      ],
+      [
+        "2026-12-05",
+        78
       ]
     ],
     "date": "Lundi 7 décembre 2026 à 19h30",
     "date_iso": "2026-12-07",
-    "derniere_maj": "2026-12-04T20:42",
-    "dispo_le": "2026-12-04T20:42",
+    "derniere_maj": "2026-12-05T00:42",
+    "dispo_le": "2026-12-05T00:42",
     "inscrits": 78,
     "intervenant": "Alexandre Macé Dubois",
     "journal": [
@@ -869,12 +881,16 @@
       [
         "2026-12-04",
         53
+      ],
+      [
+        "2026-12-05",
+        53
       ]
     ],
     "date": "Lundi 7 décembre 2026 à 19h30",
     "date_iso": "2026-12-07",
-    "derniere_maj": "2026-12-04T20:42",
-    "dispo_le": "2026-12-04T20:42",
+    "derniere_maj": "2026-12-05T00:42",
+    "dispo_le": "2026-12-05T00:42",
     "inscrits": 53,
     "intervenant": "Camille Renoux",
     "journal": [
@@ -1102,11 +1118,15 @@
       [
         "2026-12-04",
         75
+      ],
+      [
+        "2026-12-05",
+        75
       ]
     ],
     "date": "Mardi 22 décembre 2026 à 19h30",
     "date_iso": "2026-12-22",
-    "derniere_maj": "2026-12-04T20:42",
+    "derniere_maj": "2026-12-05T00:42",
     "dispo_le": "2026-11-26T13:24",
     "inscrits": 75,
     "intervenant": "Cyril Lobjois",
@@ -1203,12 +1223,16 @@
       [
         "2026-12-04",
         127
+      ],
+      [
+        "2026-12-05",
+        127
       ]
     ],
     "date": "Mardi 15 décembre 2026 à 19h30",
     "date_iso": "2026-12-15",
-    "derniere_maj": "2026-12-04T20:42",
-    "dispo_le": "2026-12-04T20:42",
+    "derniere_maj": "2026-12-05T00:42",
+    "dispo_le": "2026-12-05T00:42",
     "inscrits": 127,
     "intervenant": "Yannick Lejeune",
     "journal": [
@@ -1300,11 +1324,15 @@
       [
         "2026-12-04",
         75
+      ],
+      [
+        "2026-12-05",
+        75
       ]
     ],
     "date": "Dimanche 13 décembre 2026 à 18h00",
     "date_iso": "2026-12-13",
-    "derniere_maj": "2026-12-04T20:42",
+    "derniere_maj": "2026-12-05T00:42",
     "dispo_le": "2026-11-28T14:07",
     "inscrits": 75,
     "intervenant": "Carole ANDRE-DESSORNES",
@@ -1397,11 +1425,15 @@
       [
         "2026-12-04",
         77
+      ],
+      [
+        "2026-12-05",
+        77
       ]
     ],
     "date": "Dimanche 6 décembre 2026 à 18h00",
     "date_iso": "2026-12-06",
-    "derniere_maj": "2026-12-04T20:42",
+    "derniere_maj": "2026-12-05T00:42",
     "dispo_le": "2026-12-04T16:42",
     "inscrits": 77,
     "intervenant": "Jérémy Côme",
